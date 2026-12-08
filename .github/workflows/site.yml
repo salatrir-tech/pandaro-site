@@ -25,6 +25,8 @@ jobs:
         run: |
           set -e
           echo "pandaro.xyz" > site/CNAME
+          printf '%s' 'google-site-verification: google4ece0788403b39ca.html' > site/google4ece0788403b39ca.html
+          echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://pandaro.xyz/</loc></url></urlset>' > site/sitemap.xml
           curl -sSL -o site/UPSTREAM-LICENSE.txt "https://raw.githubusercontent.com/excalidraw/excalidraw/master/LICENSE"
           cat > site/NOTICE.txt <<'EOF'
           pandaro.xyz is a free hosted instance of Excalidraw (https://github.com/excalidraw/excalidraw), released under the MIT License. This site is not affiliated with or endorsed by the project authors.
